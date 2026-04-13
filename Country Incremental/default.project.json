@@ -1,0 +1,23 @@
+{
+  "name": "Country Incremental",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$path": "ReplicatedStorage"
+    },
+    "ServerScriptService": {
+      "$path": "ServerScriptService"
+    },
+    "StarterCharacterScripts": {
+      "$path": "StarterCharacterScripts"
+    },
+    "StarterGui": {
+      "$path": "StarterGui"
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$path": "StarterPlayerScripts"
+      }
+    }
+  }
+}
